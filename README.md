@@ -31,7 +31,7 @@ IWJJ is building AI infrastructure where trust is **earned through proof**, not 
 Sensitive data never leaves the user's device unless explicitly authorized. Privacy is architectural, not contractual.
 
 **2. Auditable Outputs**
-Every response includes cryptographic proof of what happened: what data was accessed, what model was used, what routing decision was made. Users can verify this independently.
+Every response is designed to produce cryptographic proof of what happened: what data was accessed, what model was used, what routing decision was made. Users can verify this independently.
 
 **3. Deterministic Routing**
 Queries are routed based on verifiable rules, not opaque model decisions. The system's behavior is predictable and inspectable.

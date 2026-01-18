@@ -25,7 +25,7 @@ You have only **claims**. Claims are not proof.
 
 ## What Is a Receipt?
 
-A receipt is a cryptographically signed artifact that captures:
+A receipt is a cryptographically sealed artifact that captures:
 
 1. **Input binding** — A commitment to what was asked
 2. **Routing decision** — Which processing path was taken and why

@@ -29,7 +29,7 @@ IWJJ is exploring what AI infrastructure looks like when **verification replaces
 The system distinguishes between data that must stay local, data that can be transformed, and data that can leave. This classification is enforced architecturally—not by policy, but by design. Sensitive data physically cannot reach external systems.
 
 **2. Behavioral Transparency**
-Every query produces a cryptographic receipt that binds the input, the routing decision, the data accessed, and the output. This receipt is tamper-evident and independently verifiable. Users don't have to trust what happened—they can prove it.
+Every query is intended to produce a cryptographic receipt that binds the input, the routing decision, the data accessed, and the output. This receipt is tamper-evident and independently verifiable. Users don't have to trust what happened—they can prove it.
 
 **3. Deterministic Routing**
 The system routes queries through explicit, inspectable rules. When a query stays local, you can verify why. When a query escalates to more capable systems, you can verify what was sanitized first. The routing logic is not a black box.
